@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (in case future scripts are added)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local distribution artifacts
+*.zip
+*.tar.gz
+dist/
+build/
+
+# Claude Code internal state (not part of skill)
+.claude/
+plans/
